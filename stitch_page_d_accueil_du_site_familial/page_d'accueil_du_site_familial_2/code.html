@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Famille [Nom] - Accueil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4A6C6F", // A warm, dark teal (like forest green / navy blue mix)
+            "background-light": "#f5f5f3", // Cream/beige
+            "background-dark": "#1a1a1a",
+            "accent": {
+              DEFAULT: "#c5a47e", // Gold/Sepia for accents
+              dark: "#ab8c66"
+            },
+            "text-light": "#333333",
+            "text-dark": "#e0e0e0",
+            "text-subtle-light": "#5c5c5c",
+            "text-subtle-dark": "#a0a0a0",
+            "border-light": "#e0e0e0",
+            "border-dark": "#333333"
+          },
+          fontFamily: {
+            "display": ["Work Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex w-full max-w-5xl flex-1 flex-col px-4 md:px-8">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 py-4">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] text-text-light dark:text-text-dark">Famille [Nom]</h2>
+</div>
+<div class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Histoire</a>
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Photos</a>
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Vidéos</a>
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Documents</a>
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Généalogie</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Se connecter</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 hidden sm:block" data-alt="Photo de profil d'un membre de la famille" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATlYrlEOoEqiWs4Iyp67Sub_1ZWUARnRfrVaiLzq0laYAU-Xrqax3cwCN8RAx7-cHK6EYmCEzM7TcTWsVYS60GGX_LgtQuJsVUeinD30__JkexWKDNUjKfIGL487UErQ_CtCFWgIwYliGyKgS_kJM0gsLYf5EwgE_-vA9hXjPvmubRM3Qkgb6RZINGa_baUeO1c5zn74LGt_t-2LW3fm8SUGdjc0RLoO0aPtPbsWndHikmCxp0_mQpkYKfi59OTcdU35Ha93H4QNw");'></div>
+</div>
+</header>
+<main class="flex flex-col gap-10 py-10 sm:gap-12 sm:py-12">
+<!-- HeroSection -->
+<div class="@container">
+<div class="@[480px]:p-0">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 rounded-xl items-center justify-center p-6 text-center" data-alt="Une photo de groupe intergénérationnelle et joyeuse de la famille." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjt60KmrTCWwDXGvN-0yor5cFayzDsccDrTA19wSPhDUj4GehLPRzN2boHW3qroJ79xL7ZV4XkeVvv-4Dd-jRHFPRAO_OwZNgov0boHGzOht5nF-kjlgyGwGEA9fMCobv9KuiTbXEiHE0OgskioH7--cmjGD8GVa7geG99aJEsjiMN5hYLNS01Tv3i0-GA1Kk7vzFHNKcB-vdW0A9w2mCWPajFEHxVZmiEWghNwCInlf-0EVRMhA4jSbFd8Ph1trKx0ZxfnFJnk2M");'>
+<div class="flex flex-col gap-4">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl">
+                      Bienvenue dans la famille [Nom]
+                    </h1>
+<h2 class="text-white/90 text-base font-normal leading-normal @[480px]:text-lg max-w-2xl mx-auto">
+                      Un espace pour préserver et partager la mémoire de notre famille à travers les générations.
+                    </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-accent text-primary dark:bg-accent-dark dark:text-background-dark text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90">
+<span class="truncate">Explorer nos souvenirs</span>
+</button>
+</div>
+</div>
+</div>
+<!-- TextGrid (Navigation Cards) -->
+<div>
+<h2 class="text-text-light dark:text-text-dark text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5">Explorer nos archives</h2>
+<div class="grid grid-cols-1 gap-4 p-4 sm:grid-cols-2 lg:grid-cols-3">
+<div class="flex flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="text-accent dark:text-accent-dark">
+<span class="material-symbols-outlined !text-4xl">history_edu</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Notre Histoire</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Récits et anecdotes</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="text-accent dark:text-accent-dark">
+<span class="material-symbols-outlined !text-4xl">photo_library</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Albums Photos</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Souvenirs en images</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="text-accent dark:text-accent-dark">
+<span class="material-symbols-outlined !text-4xl">movie</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Vidéos de Famille</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Les moments qui bougent</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="text-accent dark:text-accent-dark">
+<span class="material-symbols-outlined !text-4xl">folder_zip</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Archives &amp; Documents</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Papiers importants</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="text-accent dark:text-accent-dark">
+<span class="material-symbols-outlined !text-4xl">account_tree</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Arbre Généalogique</h2>
+<p class="text-text-subtle-light dark:text-text-subtle-dark text-sm font-normal leading-normal">Nos racines</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Updates Section -->
+<div>
+<h2 class="text-text-light dark:text-text-dark text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5">Actualités récentes</h2>
+<div class="flex flex-col gap-4 p-4">
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark p-4">
+<div class="flex-shrink-0 rounded-md bg-primary/20 p-2 text-primary">
+<span class="material-symbols-outlined">photo_library</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-text-light dark:text-text-dark">Nouvel album photo : Vacances 2023</h3>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">12 nouvelles photos ajoutées par Jean.</p>
+<time class="text-xs text-text-subtle-light/70 dark:text-text-subtle-dark/70">il y a 2 jours</time>
+</div>
+</div>
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark p-4">
+<div class="flex-shrink-0 rounded-md bg-primary/20 p-2 text-primary">
+<span class="material-symbols-outlined">account_tree</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-text-light dark:text-text-dark">Arbre généalogique mis à jour</h3>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">La branche de la famille Martin a été complétée.</p>
+<time class="text-xs text-text-subtle-light/70 dark:text-text-subtle-dark/70">il y a 1 semaine</time>
+</div>
+</div>
+<div class="flex items-start gap-4 rounded-lg bg-white dark:bg-background-dark border border-border-light dark:border-border-dark p-4">
+<div class="flex-shrink-0 rounded-md bg-primary/20 p-2 text-primary">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<div class="flex-1">
+<h3 class="font-bold text-text-light dark:text-text-dark">Nouvelle histoire : "Les souvenirs du grand-père"</h3>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">Un récit poignant partagé par Marie.</p>
+<time class="text-xs text-text-subtle-light/70 dark:text-text-subtle-dark/70">il y a 3 semaines</time>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto border-t border-solid border-border-light dark:border-border-dark px-4 py-8">
+<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+<div class="flex items-center gap-3">
+<div class="size-5 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">© 2024 Famille [Nom]. Tous droits réservés.</p>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Contact</a>
+<a class="text-sm font-medium leading-normal text-text-subtle-light hover:text-primary dark:text-text-subtle-dark dark:hover:text-accent" href="#">Aide</a>
+</div>
+</div>
+<div class="mt-6 text-center">
+<p class="text-sm text-primary font-bold">Prochaine réunion de famille : 15 Août 2024</p>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

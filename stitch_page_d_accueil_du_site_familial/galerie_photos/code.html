@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Souvenirs de Famille - Galerie Photos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-12 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-7xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-700 px-4 md:px-10 py-3">
+<div class="flex items-center gap-4 text-[#0d121b] dark:text-gray-100">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-[#0d121b] dark:text-gray-100">Souvenirs de Famille</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-center gap-8">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-[#0d121b] dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Accueil</a>
+<a class="text-sm font-bold leading-normal text-primary border-b-2 border-primary pb-1" href="#">Galerie Photos</a>
+<a class="text-sm font-medium leading-normal text-[#0d121b] dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Généalogie</a>
+<a class="text-sm font-medium leading-normal text-[#0d121b] dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Vidéos</a>
+<a class="text-sm font-medium leading-normal text-[#0d121b] dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Documents</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-background-light dark:bg-gray-800 text-[#0d121b] dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Avatar de l'utilisateur" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9bDLK4D5cFYamdWoDeL3qGdVH76gh99Tz8jc8bKK_s53bXlewHtZbQweQTT5xHIHV51RcEYrNITSNgPr_E2qi2Vq2_aFc0VRqBEzL2y0ZvzKJc930xP5UbadvS4dkqD1UwCVA2AHlT1pwgr9u0k2N3zoYLnOOrpnfu_vrJxMm-LxDeQo-MoQt1BENIG-M4iDrzd0RgmQMkHpguxDgfSQNbIdOy6hYt4AY8QhtVuMRBcJsWQluwAY8WLJVhGn6est4kmfLkTTlZz8");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 md:px-10 py-8">
+<div class="flex flex-wrap justify-between items-center gap-4 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-[#0d121b] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Nos Souvenirs</p>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Explorez les albums photo de la famille, des vacances aux grands événements.</p>
+</div>
+<button class="flex items-center justify-center gap-2 h-10 px-6 font-semibold tracking-wide bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add_photo_alternate</span>
+                                Ajouter des photos
+                            </button>
+</div>
+<div class="px-4 py-6">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-gray-500 dark:text-gray-400 flex border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-[#0d121b] dark:text-gray-200 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark focus:border-primary/50 h-full placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 border-l-0 text-base font-normal leading-normal" placeholder="Rechercher par nom, date, événement..." value=""/>
+</div>
+</label>
+</div>
+<h2 class="text-[#0d121b] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Nos Albums</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-4">
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Famille en vacances à la plage" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvW-0-4ZQjqYZrwLDGh39k6g7HMlVT9PeeEvpO1fB7hWzOCjieDY3aQJCILR6PzgDCPh7Ng1pegyBqiThAPdEc--y6ySbMqmrPugPSnbfEbzjQfmC1v4BUHnGefgKAys3-zW8a3dtzDOjU7jcDxwS-BkEIPnNDU-jiDWdoTXpUC1n4VDGCT6IXuiHiZlXBBD2bn6Uvj55z0MJCCl3C0btvJJz1KOBJOK5ep_TQtdbGAGRujUsjzvUqaiPBwV5wcD31fmJRj1kYZGo");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Vacances 2023</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">124 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Couple de mariés souriant" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKSLGmdipOU18a8TjC5Fga8lpEkI49VfSSfvfY6hwpLgJ64wbs1ZucV3beqjNVE6zwvV54dRfZRLlNHG5w2LRR_ZoGvHORY-P2IBcN2pu2HS3QyS6QP-44UnoxyywGe89_q39EDd99HjK8xIi7d1WVgIKl-u4Fbc23lhMOrZXfvzz4rfVH4IhCRZcTLoPQsrlFfzDtPz-pt90k5fHk0etGitGOh_WSoPXidGOhkwlQUobORnjgwdCqxeVQvGi70eCTgdeCKkhvTsQ");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Mariage de Marie &amp; Jean</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">250 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Grand-père soufflant ses bougies d'anniversaire" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAv0y4TOOEZoi49Kb84_6jcee41aQm1QFFV6Hxj5K91YSiszphei63cGylqDby0q5UX3KYf0XPuUWo3tD02jImJ178mOWHbStSn0pZM78jrSor72GKzCBr-Gxgei2ZCY6njJwpy-SeLXfDlm1RtAym6pLXpV_S4TmrHQOhGtSYA7GcingLSF4MCt_XUpg8Vf6x17EaXSscEjnUKZuu4NoHdeqfhVcNtnMozR_Ub_hT6V_Ee5i8E5vy-b2C5d6BNi9OMkcxuFY3vvsA");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Anniversaire de Grand-père 2022</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">88 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Vue du Colisée à Rome" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB7zmoj8XwmCgPv8ODY7a8eLikv8YHCJJclamhg4MTtmrkc3FS9Vbua8leNGNxkvB9Ea21PiGuC0Ihkv-94YOQfvzRKp09VsuTPNf-cTeNEKnuckTR5CpMAIb24nbY0BwtSRLA7PwKkflfbBhfLMdbrHmKpvrySzIJrTqj5iZYEpYR3utK3S8art0yR4y7_0Jv-VLwWA12k9se1JSdVFgTyJ2qkzZISBgtFQeL7i7kydMZBu4_xeoKaw46C-yEEX0OPSZ3TchTzFGI");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Voyage en Italie</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">150 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Jeune garçon jouant dans un parc" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAh1V7-xVjARJOiWoNi-5BaHvv2O_jqz_xk2mrlIK9DTwD58CrUU3wdHJOlgXZ2zo_Ddc7MjfPtVOeakjMEieHJJCixZDNlZZnX-eDBGnJdPjbjybtgkP0wHy1z84ZL-P2wwQeXzzMdyg5qMShybjYuDgJKKfoVyXdG0BUkElFKxbQHGhF5Xv4glfWbvg3G5W5rsRWPC2yFkTypHqAdS_3zrfU-Zg6ugaWZ_mN8b5RlfdgPZXknvzOgGB09_IwIGW7gl3s-oROubQg");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Photos de Paul enfant</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">95 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Famille réunie autour d'un sapin de Noël" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBKCDzhKZ_JdDk4m5ossejm2Ce2g7sT9tgFD6RM5xHYTwmecaDs0eJ6MF1KD3M64KKFFSyouLTlhp7oRM7eHm9C1EqTWseGuSxDWL3tuODlllFRoaqjjgiPzvCIpIeUsD6u83mVZZ99uWwwm5tFrm_X-MQErj4UI5HIxRLXigtWkTmdZZe7rYvLQ-sze8LtPT7sGU8D8twWBWOXjHzS7JfpykZwj_VTyORFmWRjhCxjkFJo7tGdtI3y2GY8DTROGoP9AnYfkyWQG8");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Noël en famille</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">210 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Randonnée en montagne" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmhmj2wPTlj4Uep6-Utzc_wrKc3vQ05jepB08Z-VN3W8bJ2RA3wNVjf9ZAEh1eGzuVCHEjxPlRIfYPeb2Fn74YTJ32I0E9R8b25PebOJwCGG3hVMHvMXI3GGhxfIiurwdfyPrJ9U2TaUHVbydm9kkhjIpFGZqirSWhz9knWaT1dESL3yFSWFOt-kZNN6QKnrCChIOmzzXDnco1PvKjE4LGWZ0uaBc2wvtJou3lS7WMhEffp7o9kDRRe04jTn8CEKMv5rkz2StKPSs");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Randonnée dans les Alpes</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">78 photos</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 group transform transition-transform duration-300 hover:-translate-y-1">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-xl shadow-md group-hover:shadow-xl transition-shadow duration-300" data-alt="Bébé nouveau-né" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3pRKsqRvvQS1jZ9sqLy-5R4JtnvXthV-6bQTEk9y0sjBkVXo_CCgI4cVW0DrYH5y-dwsShwHXCHCu2kIjKt6Ti5oLQdsCDoC7v1kdXjp0NM93eOLB2M0hlFC8Khha5X_mbMrwY2DM9ebO7sHHRSApGGi824du9_Kq64UBKMVua_h93c3iW5nLvBkdjPZkdlx_sTtiGCsh2W5LIh4-Qyp4bq_0xMMIH21yxx9Ot6R--EvEQB9jPB8S-3bhWfoprvjl58Haj1nQ4vw");'></div>
+<div>
+<p class="text-[#0d121b] dark:text-gray-100 text-base font-semibold leading-normal group-hover:text-primary transition-colors">Naissance de Léo</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">52 photos</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>

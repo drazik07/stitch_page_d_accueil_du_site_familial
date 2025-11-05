@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chronologie Familiale</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 px-4 sm:px-8 md:px-12 lg:px-20 xl:px-40">
+<div class="layout-content-container flex flex-col w-full max-w-5xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-4 sm:px-6 lg:px-10 py-3">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-slate-50 text-lg font-bold leading-tight tracking-[-0.015em]">Histoire Familiale</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal" href="#">Accueil</a>
+<a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="#">Chronologie</a>
+<a class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal" href="#">Galerie</a>
+<a class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal" href="#">Arbre Généalogique</a>
+</nav>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-50 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" style="font-size: 20px;">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Avatar de l'utilisateur" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCX-rMwF3XgyYVCrF_3H-_DH1E7FmMwlRwXyeQ7NuSsKl4GYugswNF_sFgtxvJNeu3qy7YHUDfhdT1tf9YX_fdjws5HqecIuKhSR2AIxTIylwikBxygeSkjyPG_n0H6UlFBm9Zt4CQmS1QxbFjleZ181F8ytJD7zu0X1Xr7gJUog3qjx7iGzy-JJn4kmRmgY3S9oPICv5j94eBkWQvw2qcxI3SJiess7zo5ViZKhs9qV1LZwPDMpWcagBA0P_G8xXqN-M2Pefnnz2g');"></div>
+</div>
+<button class="md:hidden flex items-center justify-center rounded-lg p-2 bg-slate-200 dark:bg-slate-800">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">menu</span>
+</button>
+</header>
+<main class="py-10 px-4 sm:px-6">
+<div class="flex flex-wrap justify-between gap-6 pb-8">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-slate-900 dark:text-slate-50 text-4xl font-black leading-tight tracking-[-0.033em]">La Chronologie de Notre Famille</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">Explorez les moments clés, les anecdotes et les souvenirs qui ont façonné notre histoire.</p>
+</div>
+<button class="flex items-center justify-center gap-2 h-12 px-6 bg-primary text-white rounded-lg font-bold text-sm leading-normal tracking-wide whitespace-nowrap self-start">
+<span class="material-symbols-outlined" style="font-size: 20px;">add_circle</span>
+<span>Ajouter un événement</span>
+</button>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center gap-4 py-3">
+<div class="flex-grow">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-slate-500 dark:text-slate-400 flex border-none bg-slate-200 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined" style="font-size: 24px;">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-slate-900 dark:text-slate-50 focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-slate-200 dark:bg-slate-800 h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 text-base font-normal leading-normal" placeholder="Rechercher un nom ou un événement" value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-slate-800 px-4">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Années 80</p>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" style="font-size: 20px;">arrow_drop_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-slate-800 px-4">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Famille Dupont</p>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" style="font-size: 20px;">arrow_drop_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-slate-800 px-4">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Mariages</p>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" style="font-size: 20px;">arrow_drop_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-slate-800 px-4">
+<p class="text-slate-900 dark:text-slate-50 text-sm font-medium leading-normal">Naissances</p>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50" style="font-size: 20px;">arrow_drop_down</span>
+</button>
+</div>
+</div>
+<div class="relative mt-12 px-4">
+<div class="absolute left-1/2 top-0 h-full w-0.5 -translate-x-1/2 bg-slate-300 dark:bg-slate-700"></div>
+<div class="relative flex justify-start mb-12">
+<div class="w-1/2 pr-8">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-md border border-slate-200 dark:border-slate-800">
+<div class="w-full h-40 bg-cover bg-center rounded-lg mb-4" data-alt="Photo en noir et blanc d'un couple de mariés." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLh4sVUhlkOt2CstA0xOZv7f0IFmz18SMH-x0F5rWfw1Q1SEd40u2lRD_xX0KtUfEcmu2E0wL3vC7IQtR4wyQIIHfGAmGYCFRVfNTL2F-2348v6U-Y67RSI56ZKMosr4o7g7E5DpJgB_FZOt_oEO4I-7l-V-bwtOfN4BranmAiF7ePuA19xm1qj2gKDZazhrWKC6MXyh0ZAYwH10OXGwuYJdc1woCfQq4JkcaOSpyplrZ1qQp7EUfwEO4jTjtLo8m8lgHk3z3E5IQ');"></div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">15 Juin 1955</p>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-50 mt-1">Le Mariage de Grand-mère Hélène</h3>
+<p class="text-slate-600 dark:text-slate-300 mt-2 text-sm leading-relaxed">Le début d'une nouvelle branche de notre famille, célébré dans le petit village de nos ancêtres. Une journée mémorable.</p>
+</div>
+</div>
+<div class="absolute left-1/2 top-0 -translate-x-1/2 flex items-center justify-center">
+<div class="z-10 size-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+</div>
+</div>
+<div class="relative flex justify-end mb-12">
+<div class="w-1/2 pl-8">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-md border border-slate-200 dark:border-slate-800">
+<div class="w-full h-40 bg-cover bg-center rounded-lg mb-4" data-alt="Une maison de banlieue classique avec un jardin." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSWmVrzuE1IxDgQmJYPDHPUfkMmdyy71oO3PrVdCCUP3_4OAfdZ_g8mxIOl_9MsPr-9rrid8rFDMU_-tu8iERvsZqL4_VSS4JG_l_m5zlJXxs9UcLaZdZLffMc9WYqr9jaV9MEvr8NYQYAVCvulDhqN2VcZFzYTHVt-1s7CPfImCHHxb2yCTjuszyKeEF4BhxglOb8AwxZC0EjrDnb55JENEwWNlQBVSnCO_u3iibv4NRjLLdfwfHb22ryYK02VD1f_JD-ZHdEkQw');"></div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">12 Avril 1978</p>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-50 mt-1">Achat de la maison familiale</h3>
+<p class="text-slate-600 dark:text-slate-300 mt-2 text-sm leading-relaxed">Après des années d'économies, la famille a enfin pu acheter la maison où tant de souvenirs ont été créés et qui nous rassemble encore aujourd'hui.</p>
+</div>
+</div>
+<div class="absolute left-1/2 top-0 -translate-x-1/2 flex items-center justify-center">
+<div class="z-10 size-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+</div>
+</div>
+<div class="relative flex justify-start mb-12">
+<div class="w-1/2 pr-8">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-md border border-slate-200 dark:border-slate-800">
+<div class="w-full h-40 bg-cover bg-center rounded-lg mb-4" data-alt="Un bébé nouveau-né tenant le doigt d'un adulte." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAHsaZJNKyeIyTq0nWpNCNy-gx00cFcqo2VPiWkg6lNnY6WMasfBpah4pAITUOMpH8U1BOOrZv5GkiUgrxFGRAUr5B75IU02J-TZpkwhIgKQz4DOQ2xzLNYltdDqzBY2e3mcHL4gxkCOGqadxDzlx6ar4bFocJ8Y9eqDsRFiXK2sAkjd0HzJUTiUZFlsz66xyOgvVJE4zHqdmAVfIw_sUA2QfXqrzSFndI0nXPKcCry1A5SSdpna-gRbczugVEsqgkomrxespU-SA4');"></div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">03 Mars 2002</p>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-50 mt-1">Naissance de la nouvelle génération</h3>
+<p class="text-slate-600 dark:text-slate-300 mt-2 text-sm leading-relaxed">L'arrivée des jumeaux, Léa et Léo, apportant une nouvelle joie et de l'animation dans la famille.</p>
+</div>
+</div>
+<div class="absolute left-1/2 top-0 -translate-x-1/2 flex items-center justify-center">
+<div class="z-10 size-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+</div>
+</div>
+<div class="relative flex justify-end">
+<div class="w-1/2 pl-8">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-md border border-slate-200 dark:border-slate-800">
+<div class="w-full h-40 bg-cover bg-center rounded-lg mb-4" data-alt="Vue pittoresque d'une ville côtière italienne." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCRjrMGj1P70DyPwcwMqIaTONDlGHzqGEHmJBzYkqGqSZ31tLXrF8WQXFpG3RXV1efod2ypjrJtcWuYBhDYQN1DlP63tmuralbc-sczMDPoaQD4484g8totUGPzIA0IiTJMb4SELTApUMT76h11p2v6k0Qk_0MZCcF7aSxY1oiEBW8ktUcVsaxfVr3QHRFtzC7I3FjlNyZZk-AzGva69VJ10e9jsxc1QkI1fYe8y6YWalm3ethffCPupX0qV9eIrwmuFq_kZCSMmVQ');"></div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Été 2019</p>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-50 mt-1">Le grand voyage en Italie</h3>
+<p class="text-slate-600 dark:text-slate-300 mt-2 text-sm leading-relaxed">Trois générations réunies pour un voyage inoubliable sur la terre de nos ancêtres, à la découverte de nos racines.</p>
+</div>
+</div>
+<div class="absolute left-1/2 top-0 -translate-x-1/2 flex items-center justify-center">
+<div class="z-10 size-4 rounded-full bg-primary ring-8 ring-background-light dark:ring-background-dark"></div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+</body></html>
